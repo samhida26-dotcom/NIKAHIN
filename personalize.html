@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personalisasi Undangan | NIKAHIN</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px 16px;
+      background: #f7f4ee;
+      color: #302c27;
+      font-family: "DM Sans", sans-serif;
+    }
+
+    .container {
+      max-width: 620px;
+      margin: auto;
+    }
+
+    .brand {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .brand h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 42px;
+      margin: 0;
+      letter-spacing: 3px;
+    }
+
+    .brand p {
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: #998b78;
+    }
+
+    .form-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 35px #0000000a;
+    }
+
+    h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+      font-weight: 500;
+      margin-top: 0;
+    }
+
+    .field {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ded8ce;
+      border-radius: 6px;
+      font: inherit;
+      background: #fff;
+    }
+
+    input:focus {
+      outline: 1px solid #a8957a;
+      border-color: #a8957a;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      border: 0;
+      background: #302c27;
+      color: white;
+      cursor: pointer;
+      font: inherit;
+      letter-spacing: 1px;
+      border-radius: 5px;
+    }
+
+    .note {
+      color: #918675;
+      font-size: 12px;
+      text-align: center;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header class="brand">
+      <h1>NIKAHIN.</h1>
+      <p>DIGITAL WEDDING INVITATION</p>
+    </header>
+
+    <main class="form-card">
+
+      <h2>Personalisasi Undangan</h2>
+
+      <p>Lengkapi informasi pernikahan Anda.</p>
+
+      <form id="personalizeForm">
+
+        <div class="field">
+          <label for="groom">Nama Mempelai Pria</label>
+          <input id="groom" type="text"
+            placeholder="Contoh: Rizky" required>
+        </div>
+
+        <div class="field">
+          <label for="bride">Nama Mempelai Wanita</label>
+          <input id="bride" type="text"
+            placeholder="Contoh: Nadia" required>
+        </div>
+        <div class="field">
+    <label for="heroPhoto">Foto Cover Utama</label>
+    <input id="heroPhoto" type="file" accept="image/*">
+</div>
+        <div class="field">
+  <label for="groomPhoto">Foto Mempelai Pria</label>
+  <input id="groomPhoto" type="file" accept="image/*">
+</div>
+
+<div class="field">
+  <label for="bridePhoto">Foto Mempelai Wanita</label>
+  <input id="bridePhoto" type="file" accept="image/*">
+</div>
+<div class="field">
+    <label for="galleryPhoto1">Foto Galeri 1</label>
+    <input id="galleryPhoto1" type="file" accept="image/*">
+</div>
+
+<div class="field">
+    <label for="galleryPhoto2">Foto Galeri 2</label>
+    <input id="galleryPhoto2" type="file" accept="image/*">
+</div>
+
+<div class="field">
+    <label for="galleryPhoto3">Foto Galeri 3</label>
+    <input id="galleryPhoto3" type="file" accept="image/*">
+</div>
+<div class="field">
+    <label for="groomParents">Nama Orang Tua Mempelai Pria</label>
+    <input
+        id="groomParents"
+        type="text"
+        placeholder="Contoh: Bapak Budi & Ibu Ratna"
+        required
+    >
+</div>
+
+<div class="field">
+    <label for="brideParents">Nama Orang Tua Mempelai Wanita</label>
+    <input
+        id="brideParents"
+        type="text"
+        placeholder="Contoh: Bapak Hendra & Ibu Sari"
+        required
+    >
+</div>
+        <div class="field">
+          <label for="date">Tanggal Pernikahan</label>
+          <input id="date" type="date" required>
+        </div>
+
+        <div class="field">
+          <label for="ceremonyTime">Waktu Akad</label>
+          <input id="ceremonyTime" type="time" required>
+        </div>
+
+        <div class="field">
+          <label for="ceremonyPlace">Tempat Akad</label>
+          <input id="ceremonyPlace" type="text"
+            placeholder="Nama tempat acara" required>
+        </div>
+
+<div class="field">
+  <label for="ceremonyAddress">Alamat Akad</label>
+  <input id="ceremonyAddress" type="text"
+    placeholder="Alamat lengkap lokasi akad" required>
+</div>
+
+<hr>
+
+<h3>Informasi Resepsi</h3>
+
+<div class="field">
+  <label for="receptionTime">Waktu Resepsi</label>
+  <input id="receptionTime" type="text"
+    placeholder="Contoh: 11.00 - 14.00 WIB" required>
+</div>
+
+<div class="field">
+  <label for="receptionPlace">Tempat Resepsi</label>
+  <input id="receptionPlace" type="text"
+    placeholder="Nama gedung atau lokasi" required>
+</div>
+
+<div class="field">
+  <label for="receptionAddress">Alamat Resepsi</label>
+  <input id="receptionAddress" type="text"
+    placeholder="Alamat lengkap lokasi resepsi" required>
+</div>
+
+        <button type="submit">
+          BUAT PREVIEW UNDANGAN
+        </button>
+
+      </form>
+
+      <p class="note">
+        NIKAHIN — Made with love.
+      </p>
+
+    </main>
+
+  </div>
+
+<script>
+  const form = document.getElementById("personalizeForm");
+
+  form.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    // 1. Ambil data dari formulir
+   // Fungsi mengubah huruf awal setiap kata menjadi kapital
+function titleCase(name) {
+  return name
+    .toLowerCase()
+    .replace(/\b\w/g, letter => letter.toUpperCase());
+}
+
+// Ambil nama dan rapikan otomatis
+const groom = titleCase(
+  document.getElementById("groom").value.trim()
+);
+
+const bride = titleCase(
+  document.getElementById("bride").value.trim()
+);
+const groomParents = document.getElementById("groomParents").value.trim();
+const brideParents = document.getElementById("brideParents").value.trim();
+    const date = document.getElementById("date").value;
+    const ceremonyTime = document.getElementById("ceremonyTime").value;
+    const ceremonyPlace = document.getElementById("ceremonyPlace").value.trim();
+
+const ceremonyAddress = document.getElementById("ceremonyAddress").value.trim();
+
+const receptionTime = document.getElementById("receptionTime").value.trim();
+
+const receptionPlace = document.getElementById("receptionPlace").value.trim();
+
+const receptionAddress = document.getElementById("receptionAddress").value.trim();
+// Ambil foto dari input
+const heroFile = document.getElementById("heroPhoto").files[0];
+const groomFile = document.getElementById("groomPhoto").files[0];
+const brideFile = document.getElementById("bridePhoto").files[0];
+const galleryFile1 = document.getElementById("galleryPhoto1").files[0];
+const galleryFile2 = document.getElementById("galleryPhoto2").files[0];
+const galleryFile3 = document.getElementById("galleryPhoto3").files[0];
+
+// Ubah foto menjadi data URL
+function readPhoto(file) {
+    return new Promise((resolve) => {
+        if (!file) return resolve("");
+
+        const reader = new FileReader();
+
+        reader.onload = (event) => {
+            const img = new Image();
+
+            img.onload = () => {
+                const canvas = document.createElement("canvas");
+
+                const maxWidth = 1200;
+                const scale = Math.min(1, maxWidth / img.width);
+
+                canvas.width = img.width * scale;
+                canvas.height = img.height * scale;
+
+                const ctx = canvas.getContext("2d");
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+                resolve(canvas.toDataURL("image/jpeg", 0.65));
+            };
+
+            img.src = event.target.result;
+        };
+
+        reader.readAsDataURL(file);
+    });
+}
+
+const heroPhoto = await readPhoto(heroFile);
+const groomPhoto = await readPhoto(groomFile);
+const bridePhoto = await readPhoto(brideFile);
+const galleryPhoto1 = await readPhoto(galleryFile1);
+const galleryPhoto2 = await readPhoto(galleryFile2);
+const galleryPhoto3 = await readPhoto(galleryFile3);
+
+    // 2. Simpan data sebagai satu objek
+   
+
+ const customerData = {
+    groom: groom,
+    bride: bride,
+    heroPhoto: heroPhoto,
+    groomPhoto: groomPhoto,
+bridePhoto: bridePhoto,
+galleryPhoto1: galleryPhoto1,
+galleryPhoto2: galleryPhoto2,
+galleryPhoto3: galleryPhoto3,
+   groomParents: groomParents,
+brideParents: brideParents,
+    date: date,
+    ceremonyTime: ceremonyTime,
+    ceremonyPlace: ceremonyPlace,
+    ceremonyAddress: ceremonyAddress,
+    receptionTime: receptionTime,
+    receptionPlace: receptionPlace,
+    receptionAddress: receptionAddress
+    
+};
+
+
+    // 3. Simpan sementara di browser
+    localStorage.setItem(
+      "nikahinDraft",
+      JSON.stringify(customerData)
+    );
+
+    // 4. Tampilkan konfirmasi
+    alert("Data berhasil disimpan! Kita lanjut membuat preview.");
+
+    // 5. Pindah ke halaman undangan
+    window.location.href = "index.html";
+  });
+</script>
+</body>
+</html>
+
+</body>
+</html>
